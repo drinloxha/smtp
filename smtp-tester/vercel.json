@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "pages/api/smtp-test.js": {
+      "maxDuration": 60
+    }
+  }
+}
